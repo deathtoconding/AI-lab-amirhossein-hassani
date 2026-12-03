@@ -1,5 +1,5 @@
-name: amirhossein hassani
-role: designer
+## name: amirhossein hassani
+## role: designer
 # طراحی، تقسیم الگوریتم و پیاده‌سازی شبکه کد
 
 ## پروژه تشخیص ارقام دست‌نویس (Handwritten Digit Recognition)
